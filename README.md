@@ -29,7 +29,7 @@ Use this gateway to find the right canon, jump into its GitHub repository, open 
 - [Catalog](./docs/catalog.md)
 - [How to Use These Guides](./docs/how-to-use.md)
 - [Machine-readable manifest](./manifest.json)
-- Gateway Pages site, once enabled: **https://stunspot.github.io/stunspots-guides/**
+- Gateway Pages site: **https://stunspot.github.io/stunspots-guides/**
 - Public website landing page: **https://stunspot.com/#guides**
 
 ---
