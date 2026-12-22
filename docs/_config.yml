@@ -10,4 +10,10 @@ permalink: pretty
 exclude:
   - README.md
   - manifest.json
-  - PLACEHOLDERS.md
+  - MANIFEST.md
+  - NEWGUIDE.md
+  - STATUS.md
+  - CHANGELOG.md
+  - SECURITY.md
+  - LICENSE.md
+  - CITATION.cff

@@ -7,10 +7,11 @@ authors:
     given-names: "Sam"
     alias: "stunspot"
     affiliation: "Collaborative Dynamics"
-version: "0.1.0"
-date-released: "2026-06-29"
+version: "1.1.0"
+date-released: "2026-12-22"
+url: "https://stunspot.github.io/stunspots-guides/"
 repository-code: "https://github.com/Stunspot/stunspots-guides"
-license: "CC-BY-NC-SA-4.0"
+license: "CC-BY-4.0"
 keywords:
   - advanced-knowledge-base
   - rag

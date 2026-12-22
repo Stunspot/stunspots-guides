@@ -1,37 +1,39 @@
 # Status
 
 **Repository:** `Stunspot/stunspots-guides`  
-**Status:** first-pass catalog complete  
-**Compiled:** 2026-06-29  
+**Status:** v1.1 catalog synchronization (11 public guide canons, 171 canonical reports)  
+**Updated:** 2026-12-22  
 **Maintainer:** Sam “stunspot” Walker / Collaborative Dynamics
 
 ## Current Function
 
 This repository is the canonical GitHub gateway for the public **Stunspot’s Guide to…** Advanced Knowledge Base library.
 
-It currently provides:
+It provides:
 
-- a public README catalog
-- a machine-readable `manifest.json`
-- a GitHub Pages-ready `/docs` site
-- a catalog page
-- a usage guide
-- a placeholder/follow-up ledger
+- a public README catalog with per-guide report counts, pack layouts, and use-case routing
+- a machine-readable `manifest.json` indexing all 11 public guide repositories (171 canonical reports total)
+- a complete structural inventory in [`MANIFEST.md`](./MANIFEST.md)
+- a GitHub Pages-ready `/docs` site (`index.md`, `catalog.md`, `how-to-use.md`)
+- a new-guide maintenance checklist in [`NEWGUIDE.md`](./NEWGUIDE.md)
+- a gateway security policy in [`SECURITY.md`](./SECURITY.md)
 
 ## Current Catalog Count
 
-11 public guide repositories are indexed.
+- **11** public guide repositories indexed (**171** canonical source reports across the library):
+  - **1** multi-part flagship canon (`stunspots-guide-to-ai-systems`, 37 reports across 12 volumes, packaged by part, by volume, and omnibus).
+  - **10** domain canons (`10` to `16` source reports each, packaged by report, compiled volume packs, and omnibus, harmonized to `v1.1` / `CC BY 4.0`).
 
-## Known Follow-Ups
+## Ongoing Maintenance
 
-See [`PLACEHOLDERS.md`](./PLACEHOLDERS.md).
+See [`NEWGUIDE.md`](./NEWGUIDE.md) for the catalog update checklist when adding or revising public guide repositories.
 
-Key pending decisions:
+Settled gateway decisions:
 
-- confirm public website URL, probably `https://stunspot.com/guides`
-- enable GitHub Pages for this repo from `/docs`
-- decide whether gateway-specific brand images are worth creating
-- decide whether the gateway needs its own DOI, or whether citation should stay with individual guide repos
+- Public website landing page: `https://stunspot.com/#guides`
+- GitHub Pages site: `https://stunspot.github.io/stunspots-guides/`
+- Gateway brand assets committed under `docs/assets/brand/` (`readme-hero.png`, `pages-hero.png`, `social-preview.png`, `social-preview.jpg`, `coldwire-bg.jpg`)
+- Citation custody stays with each individual guide repository (`CITATION.cff` and per-guide Zenodo DOIs where issued); cite this gateway only when referencing the library index itself.
 
 ## Release Notes
 

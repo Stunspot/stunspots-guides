@@ -22,7 +22,7 @@ Use them as:
 
 ### 1. Pick the right canon
 
-Start from the [Catalog]({{ '/catalog/' | relative_url }}). Choose the guide whose domain matches the task.
+Start from the [Catalog](./catalog.md). Choose the guide whose domain matches the task.
 
 For cross-domain problems, combine guides deliberately. For example:
 
@@ -31,9 +31,9 @@ For cross-domain problems, combine guides deliberately. For example:
 - Investigative market analysis: **Investigative News Intelligence** + **Macroeconomics** + **Sales Prospecting Strategy**
 - Human-centered product or organizational reasoning: **Human Behavioral Neurobiology** + **Business Venture Formulation** + **Game Theory**
 
-### 2. Prefer compiled packs first
+### 2. Prefer compiled packs (or `by-part/` in AI Systems) first
 
-Most guide repositories include:
+The 10 standard domain guide repositories include:
 
 ```text
 knowledge-packs/
@@ -42,7 +42,16 @@ knowledge-packs/
 └── omnibus/
 ```
 
-For most AI systems, start with `compiled-packs/`.
+The flagship **AI Systems** repository (37 reports across 12 volumes) stores canonical reports under `docs/volume-01/` through `docs/volume-12/` and packages them as:
+
+```text
+knowledge-packs/
+├── by-part/      # Recommended default (5 multi-volume packs)
+├── by-volume/    # 12 single-volume packs
+└── omnibus/      # Full 37-report omnibus
+```
+
+For most AI systems, start with `compiled-packs/` (or `by-part/` in AI Systems).
 
 Compiled packs usually give the best balance between:
 
@@ -51,9 +60,9 @@ Compiled packs usually give the best balance between:
 - preserved conceptual structure
 - easier upload into AI Projects, RAG systems, NotebookLM-style tools, and long-context workspaces
 
-### 3. Use by-report packs for precision
+### 3. Use individual reports for precision
 
-Use `knowledge-packs/by-report/` when you need source-level separation, better citation discipline, or fine-grained retrieval.
+Use `knowledge-packs/by-report/` (or `docs/volume-01/`..`docs/volume-12/` in AI Systems) when you need source-level separation, better citation discipline, or fine-grained retrieval.
 
 This is usually best for:
 
@@ -83,15 +92,15 @@ When citing a guide, use that guide’s own:
 
 - `CITATION.cff`
 - `LICENSE.md`
-- `STATUS.md`
+- `STATUS.md` (or `NOTICE.md` in AI Systems)
 - `CHANGELOG.md`
-- `manifest.json`
+- `manifest.json` (where present)
 
 Use this gateway only when citing the catalog itself.
 
 ## Common Pattern
 
-A typical guide repository works like this:
+A typical standard guide repository works like this:
 
 | Area | Purpose |
 |---|---|
@@ -101,6 +110,7 @@ A typical guide repository works like this:
 | `STATUS.md` | Release and completion status. |
 | `CITATION.cff` | Citation metadata. |
 | `LICENSE.md` | License terms for that guide. |
+| `SECURITY.md` | Security and private reporting policy. |
 | `docs/` | Navigation, Pages support, and usage guidance. |
 | `knowledge-packs/by-report/` | Individual source-report corpus. |
 | `knowledge-packs/compiled-packs/` | Grouped upload packs. |
