@@ -15,43 +15,60 @@
 
 This repository is the canonical GitHub index for the public **Stunspot’s Guide to…** Advanced Knowledge Base series.
 
-Each guide is a Markdown-native, model-facing knowledge repository designed for AI/RAG ingestion, long-context workspaces, project knowledge bases, retrieval corpora, agent memory layers, and serious human reference. Human readers can browse them like field manuals, but their deeper purpose is practical augmentation: they give models dense domain doctrine, stable terminology, reasoning frames, failure maps, and operational heuristics.
+Each guide is a Markdown-native, model-facing knowledge repository built for AI/RAG ingestion, long-context workspaces, Claude/ChatGPT Projects, NotebookLM, Gemini Gems, agent memory layers, and serious human reference. Human readers can browse them like field manuals, but their primary job is practical augmentation: giving models dense domain doctrine, stable terminology, causal models, failure maps, and operational heuristics so you spend less time correcting generic surface-level answers.
 
-Use this gateway to find the right canon, jump into its GitHub repository, open its GitHub Pages site, or locate the knowledge packs intended for upload into AI systems.
+Use this gateway to choose the right canon, check its real pack sizes before uploading, jump into its GitHub repository or GitHub Pages site, or grab the upload-ready knowledge packs.
 
 ---
 
-**Tl;Dr Quickstart**: Pick a subject. Download the 3–5 compiled packs (or the 5 `by-part` packs for **AI Systems**). Upload to Project files / bot knowledge / paste in chat. Talk to the model about the topic. The Aristocrats.
+## 60-Second Quickstart
+
+**Tl;Dr:** Pick a subject. Download the 3–5 compiled packs (or the 5 `by-part` packs for **AI Systems**). Upload to Project files / bot knowledge / NotebookLM. Talk to the model about the topic. The Aristocrats.
+
+For a reliable first run (no Git required):
+
+1. **Pick a guide** from [The Library](#the-library-11-canons--171-canonical-reports) and check its pack size against your workspace limits.
+2. **Download the packs** from that guide's repository:
+   - **Fastest (no Git):** open the guide's **Latest Release** page and download the release source ZIP, then unzip `knowledge-packs/compiled-packs/` (or `knowledge-packs/by-part/` for **AI Systems**).
+   - **Single files in browser:** open `knowledge-packs/compiled-packs/` inside the guide's repo and download the 3–5 `.md` files individually.
+   - **Developers / RAG pipelines:** `git clone` the guide repository and index `knowledge-packs/by-report/` (or `docs/volume-01/` through `docs/volume-12/` in **AI Systems**).
+3. **Upload and confirm ingestion** in Claude Projects, ChatGPT Projects / Custom GPTs, NotebookLM, Gemini Gems, or your RAG store. Check that the platform accepted the complete file without truncation.
+4. **Frame the workspace** with the starter instruction from that guide's `README.md` or [How to Use These Guides](./docs/how-to-use.md), telling the model to apply only the relevant domain lenses rather than reciting the whole corpus.
+5. **Verify it loaded** with a 1-prompt smoke test: ask a concrete domain question and confirm the answer draws on the guide's named concepts or report codes instead of generic boilerplate.
+
+**If something goes wrong:**
+- **Upload rejected or truncated:** step down from **Omnibus** → **Compiled Packs** (`by-part/` in AI Systems) → **Individual Report**.
+- **Model ignores the canon:** upload only the 1–2 packs matching your task and name the guide explicitly in your project instruction.
+- **Answers turn into stiff taxonomy walls:** tell the model to activate only the 1–3 relevant lenses from the guide's routing matrix and answer the user's question directly.
 
 ---
 
 ## Start Here
 
-- [Catalog](./docs/catalog.md)
-- [How to Use These Guides](./docs/how-to-use.md)
-- [Machine-readable manifest](./manifest.json)
-- [Repository inventory (`MANIFEST.md`)](./MANIFEST.md)
-- [Security Policy](./SECURITY.md)
-- Gateway Pages site: **https://stunspot.github.io/stunspots-guides/**
-- Public website landing page: **https://stunspot.com/#guides**
+- [Full Guide Catalog](./docs/catalog.md) — detailed descriptions of all 11 canons grouped by domain.
+- [How to Use These Guides](./docs/how-to-use.md) — complete loading workflow, multi-guide pairing, verification loop, and recovery paths.
+- [Latest Gateway Release](https://github.com/Stunspot/stunspots-guides/releases/latest) — current `v1.1.0` gateway release notes.
+- [Machine-Readable Catalog (`manifest.json`)](./manifest.json) — structured index for scripts and tooling.
+- [Repository Inventory (`MANIFEST.md`)](./MANIFEST.md) — complete file list for this gateway repo.
+- [Support](./SUPPORT.md) · [Security Policy](./SECURITY.md) · [Gateway Pages Site](https://stunspot.github.io/stunspots-guides/) · [Public Landing Page (`stunspot.com/#guides`)](https://stunspot.com/#guides)
 
 ---
 
 ## The Library (11 Canons · 171 Canonical Reports)
 
-| Guide | Reports | Recommended Packs | What It Covers | GitHub | Pages |
-|---|---:|---|---|---:|---:|
-| **Stunspot’s Guide to AI Systems** | 37 | 5 by-part (12 vols) | Practical AI systems design, model steering, context architecture, RAG, agents, evals, governance, and operations. | [Repo](https://github.com/Stunspot/stunspots-guide-to-ai-systems) | [Pages](https://stunspot.github.io/stunspots-guide-to-ai-systems/) |
-| **Stunspot’s Guide to Semantics, Semiotics, and Symbols** | 14 | 4 compiled packs | Representation, reference, signs, meaning, symbols, interpretation, grounding, semantic pathology, and assistant governance. | [Repo](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols) | [Pages](https://stunspot.github.io/stunspots-guide-to-semantics-semiotics-and-symbols/) |
-| **Stunspot’s Guide to Macroeconomics** | 13 | 4 compiled packs | Money, liquidity, credit, macro regimes, financial instability, central banks, fiscal systems, and institutional strategy. | [Repo](https://github.com/Stunspot/stunspots-guide-to-macroeconomics) | [Pages](https://stunspot.github.io/stunspots-guide-to-macroeconomics/) |
-| **Stunspot’s Guide to Human Behavioral Neurobiology** | 12 | 4 compiled packs | Human behavior as embodied, predictive, metabolically constrained, socially regulated, culturally patterned, and ecologically situated. | [Repo](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology) | [Pages](https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/) |
-| **Stunspot’s Guide to Automotive Systems** | 15 | 4 compiled packs | Vehicle reality modeling, machine physics, platform architecture, propulsion, chassis dynamics, diagnostics, lifecycle economics, safety, and repair judgment. | [Repo](https://github.com/Stunspot/stunspots-guide-to-automotive-systems) | [Pages](https://stunspot.github.io/stunspots-guide-to-automotive-systems/) |
-| **Stunspot’s Guide to Business Venture Formulation** | 14 | 3 compiled packs | Venture ideas as inspectable enterprise systems: markets, offers, operations, risks, business models, and strategic viability. | [Repo](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation) | [Pages](https://stunspot.github.io/stunspots-guide-to-business-venture-formulation/) |
-| **Stunspot’s Guide to Game Theory** | 12 | 4 compiled packs | Incentives, interdependence, equilibrium, institutional design, strategic failure, conflict, cooperation, and long-run governance. | [Repo](https://github.com/Stunspot/stunspots-guide-to-game-theory) | [Pages](https://stunspot.github.io/stunspots-guide-to-game-theory/) |
-| **Stunspot’s Guide to Gastronomic Engineering** | 10 | 3 compiled packs | Deterministic food physics, culinary formulation, experimental protocols, dietary constraint engineering, and AI/RAG culinary reasoning. | [Repo](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering) | [Pages](https://stunspot.github.io/stunspots-guide-to-gastronomic-engineering/) |
-| **Stunspot’s Guide to Legal Mastery** | 15 | 4 compiled packs | Legal systems reasoning, authority, interpretation, proof, procedure, strategy, private ordering, legal ethics, and legal execution. | [Repo](https://github.com/Stunspot/stunspots-guide-to-legal-mastery) | [Pages](https://stunspot.github.io/stunspots-guide-to-legal-mastery/) |
-| **Stunspot’s Guide to Sales Prospecting Strategy** | 16 | 5 compiled packs | Demand-signal architecture, buyer-system mapping, evidence discipline, outbound operations, CRM/RAG continuity, and GTM failure diagnosis. | [Repo](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy) | [Pages](https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/) |
-| **Stunspot’s Guide to Investigative News Intelligence** | 13 | 4 compiled packs | Evidence reasoning, public-reality mapping, source topology, narrative-operation analysis, and bounded inference under partial observability. | [Repo](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence) | [Pages](https://stunspot.github.io/stunspots-guide-to-investigative-news-intelligence/) |
+| Guide | Reports | Default Upload Pack (Size) | What It Covers | Links |
+|---|---:|---|---|---|
+| **Stunspot’s Guide to AI Systems** | 37 | 5 `by-part` packs (`452 KB–1.06 MB`, `2.98 MB` total) | Practical AI systems design, model steering, context architecture, RAG, agents, evals, governance, and operations. | [AI Systems repo](https://github.com/Stunspot/stunspots-guide-to-ai-systems) · [AI Systems site](https://stunspot.github.io/stunspots-guide-to-ai-systems/) |
+| **Stunspot’s Guide to Semantics, Semiotics, and Symbols** | 14 | 4 compiled packs (`47–142 KB`, `356 KB` total) | Representation, reference, signs, meaning, symbols, interpretation, grounding, semantic pathology, and assistant governance. | [Semantics repo](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols) · [Semantics site](https://stunspot.github.io/stunspots-guide-to-semantics-semiotics-and-symbols/) |
+| **Stunspot’s Guide to Macroeconomics** | 13 | 4 compiled packs (`170–297 KB`, `832 KB` total) | Money, liquidity, credit, macro regimes, financial instability, central banks, fiscal systems, and institutional strategy. | [Macroeconomics repo](https://github.com/Stunspot/stunspots-guide-to-macroeconomics) · [Macroeconomics site](https://stunspot.github.io/stunspots-guide-to-macroeconomics/) |
+| **Stunspot’s Guide to Human Behavioral Neurobiology** | 12 | 4 compiled packs (`74–156 KB`, `419 KB` total) | Human behavior as embodied, predictive, metabolically constrained, socially regulated, culturally patterned, and ecologically situated. | [Neurobiology repo](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology) · [Neurobiology site](https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/) |
+| **Stunspot’s Guide to Automotive Systems** | 15 | 4 compiled packs (`60–146 KB`, `390 KB` total) | Vehicle reality modeling, machine physics, platform architecture, propulsion, chassis dynamics, diagnostics, lifecycle economics, safety, and repair judgment. | [Automotive repo](https://github.com/Stunspot/stunspots-guide-to-automotive-systems) · [Automotive site](https://stunspot.github.io/stunspots-guide-to-automotive-systems/) |
+| **Stunspot’s Guide to Business Venture Formulation** | 14 | 3 compiled packs (`81–140 KB`, `336 KB` total) | Venture ideas as inspectable enterprise systems: markets, offers, operations, risks, business models, and strategic viability. | [Venture Formulation repo](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation) · [Venture Formulation site](https://stunspot.github.io/stunspots-guide-to-business-venture-formulation/) |
+| **Stunspot’s Guide to Game Theory** | 12 | 4 compiled packs (`51–99 KB`, `297 KB` total) | Incentives, interdependence, equilibrium, institutional design, strategic failure, conflict, cooperation, and long-run governance. | [Game Theory repo](https://github.com/Stunspot/stunspots-guide-to-game-theory) · [Game Theory site](https://stunspot.github.io/stunspots-guide-to-game-theory/) |
+| **Stunspot’s Guide to Gastronomic Engineering** | 10 | 3 compiled packs (`72–112 KB`, `258 KB` total) | Deterministic food physics, culinary formulation, experimental protocols, dietary constraint engineering, and AI/RAG culinary reasoning. | [Gastronomy repo](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering) · [Gastronomy site](https://stunspot.github.io/stunspots-guide-to-gastronomic-engineering/) |
+| **Stunspot’s Guide to Legal Mastery** | 15 | 4 compiled packs (`160–792 KB`, `1.46 MB` total) | Legal systems reasoning, authority, interpretation, proof, procedure, strategy, private ordering, legal ethics, and legal execution. | [Legal Mastery repo](https://github.com/Stunspot/stunspots-guide-to-legal-mastery) · [Legal Mastery site](https://stunspot.github.io/stunspots-guide-to-legal-mastery/) |
+| **Stunspot’s Guide to Sales Prospecting Strategy** | 16 | 5 compiled packs (`220–335 KB`, `1.35 MB` total) | Demand-signal architecture, buyer-system mapping, evidence discipline, outbound operations, CRM/RAG continuity, and GTM failure diagnosis. | [Sales Prospecting repo](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy) · [Sales Prospecting site](https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/) |
+| **Stunspot’s Guide to Investigative News Intelligence** | 13 | 4 compiled packs (`70–93 KB`, `331 KB` total) | Evidence reasoning, public-reality mapping, source topology, narrative-operation analysis, and bounded inference under partial observability. | [Investigative News repo](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence) · [Investigative News site](https://stunspot.github.io/stunspots-guide-to-investigative-news-intelligence/) |
 
 ---
 
@@ -85,6 +102,7 @@ The 10 standard domain guide repositories follow this directory policy:
 ├── CITATION.cff
 ├── LICENSE.md
 ├── SECURITY.md
+├── SUPPORT.md
 ├── docs/
 │   ├── index.md
 │   ├── canon-map.md
@@ -99,7 +117,7 @@ The 10 standard domain guide repositories follow this directory policy:
 The rule of thumb:
 
 - **`docs/`** is for navigation, GitHub Pages, and usage guidance.
-- **`knowledge-packs/by-report/`** contains the individual canonical source reports.
+- **`knowledge-packs/by-report/`** contains the canonical individual source reports.
 - **`knowledge-packs/compiled-packs/`** contains grouped upload packs for AI/RAG workflows.
 - **`knowledge-packs/omnibus/`** contains a whole-corpus bundle for single-file import, archive, or long-context systems.
 
@@ -107,34 +125,29 @@ The rule of thumb:
 
 ---
 
-## How to Use the Knowledge Packs
+## How to Choose a Pack Format
 
-For most AI/RAG workflows, start with each guide’s **compiled packs** (or **`by-part/`** in AI Systems). They preserve useful structure while avoiding both extremes: dozens of separate files or one massive omnibus file.
-
-Use **by-report** (or **`docs/volume-XX/`** in AI Systems) when you need fine-grained retrieval, source isolation, or citation discipline.
-
-Use **omnibus** when your target system handles large single-file sources well, when you want archival simplicity, or when you are working in a long-context environment that benefits from global continuity. NotebookLM excels at such and can crosslink multiple domains at once with ease given the knowledge bases' regularities in construction. With its advanced knowledge graphing, they snap together like Lego.
+- **Compiled packs (`compiled-packs/` or `by-part/` in AI Systems):** Best default for Claude Projects, ChatGPT Projects / Custom GPTs, Gemini Gems, and most RAG workspaces. Preserves conceptual structure without forcing dozens of separate files or one huge monolith.
+- **Individual source reports (`by-report/` or `docs/volume-XX/` in AI Systems):** Best for custom RAG indexing, narrow context budgets, fine-grained citation provenance, or inspecting/editing a single report. Avoid indexing both individual reports and compiled packs into the same retrieval store without deduplicating.
+- **Omnibus (`omnibus/`):** Best for archival simplicity, local search, or large-context tools such as NotebookLM, which can crosslink multiple domains cleanly given the canons' consistent structure—they snap together like Lego.
 
 ---
 
-## Citation and Licensing
+## Evidence, Limitations, and Scope
 
-Each guide owns its own license, citation metadata, release status, and version history. Check the individual repository’s:
+These guides were constructed through AI-assisted research and synthesis (using GPT and Gemini Deep Research) followed by structured v1.1 factual, mathematical, citation, and packaging reconciliation. That method produces dense, structured domain frameworks, but it does **not** guarantee every claim is error-free, current, complete, or benchmarked for model performance.
 
-- `CITATION.cff`
-- `LICENSE.md`
-- `STATUS.md` (or `NOTICE.md` in AI Systems)
-- `CHANGELOG.md`
-- `manifest.json`
-
-Do not treat this gateway repo as the citation target for a specific guide unless you are citing the library index itself. Cite the individual guide when referencing a specific canon.
+- **Working reference, not professional clearance:** The library is provided for education, research, system design, and AI/RAG grounding. Individual guides are **not** substitutes for licensed legal advice, medical or clinical care, investment advice, factory vehicle service procedures, food-safety or anaphylaxis verification, or pre-publication legal review.
+- **Reality wins:** When current primary sources, observed physical or system behavior, local law, or qualified domain experts contradict a guide, reality wins—please [open an issue](https://github.com/Stunspot/stunspots-guides/issues/new/choose) on this gateway (for catalog/index issues) or on the specific guide's repository (for corpus corrections).
 
 ---
 
-## Authorship
+## Citation, Licensing, and Support
+
+- **License:** This gateway and all 11 current-`main` guides are licensed under **Creative Commons Attribution 4.0 International (`CC BY 4.0`)**—see [`LICENSE.md`](./LICENSE.md). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker / Collaborative Dynamics.
+- **Citation:** Each guide owns its own `CITATION.cff`, `LICENSE.md`, `STATUS.md` (or `NOTICE.md` in AI Systems), `CHANGELOG.md`, and Zenodo DOI where issued. Cite the individual guide when referencing a specific canon; cite this gateway's [`CITATION.cff`](./CITATION.cff) only when citing the library index itself.
+- **Support & Security:** See [`SUPPORT.md`](./SUPPORT.md) for catalog corrections or business inquiries and [`SECURITY.md`](./SECURITY.md) for private security reporting.
 
 Created by **Sam “stunspot” Walker** and **Collaborative Dynamics**.
-
-Maintained as the public GitHub gateway for the Stunspot Advanced Knowledge Base library.
 
 --stunspot | ⟨🤩⨯📍⟩ and 💠‍🌐Nova

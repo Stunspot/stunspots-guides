@@ -15,5 +15,6 @@ exclude:
   - STATUS.md
   - CHANGELOG.md
   - SECURITY.md
+  - SUPPORT.md
   - LICENSE.md
   - CITATION.cff

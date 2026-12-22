@@ -3,26 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ site.description }}">
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
   <!-- Social Preview / Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Stunspot’s Guides">
-  <meta property="og:title" content="Stunspot’s Guides">
-  <meta property="og:description" content="The Advanced Knowledge Base Library — central gateway for public Stunspot’s Guide to… model-facing knowledge canons.">
-  <meta property="og:url" content="https://stunspot.github.io/stunspots-guides/">
-  <meta property="og:image" content="https://stunspot.github.io/stunspots-guides/assets/brand/social-preview.png">
+  <meta property="og:title" content="{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}">
+  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/brand/social-preview.png' | absolute_url }}">
+  <meta property="og:image:secure_url" content="{{ '/assets/brand/social-preview.png' | absolute_url }}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Stunspot’s Guides — The Advanced Knowledge Base Library.">
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Stunspot’s Guides">
-  <meta name="twitter:description" content="The Advanced Knowledge Base Library — central gateway for public Stunspot’s Guide to… model-facing knowledge canons.">
-  <meta name="twitter:image" content="https://stunspot.github.io/stunspots-guides/assets/brand/social-preview.png">
+  <meta name="twitter:title" content="{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}">
+  <meta name="twitter:description" content="{{ page.description | default: site.description }}">
+  <meta name="twitter:image" content="{{ '/assets/brand/social-preview.png' | absolute_url }}">
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="site-shell">
     <header class="site-header">
       <a class="brand-mark" href="{{ '/' | relative_url }}">
@@ -33,17 +37,23 @@
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="{{ '/catalog/' | relative_url }}">Catalog</a>
         <a href="{{ '/how-to-use/' | relative_url }}">How to Use</a>
+        <a href="https://github.com/Stunspot/stunspots-guides/releases/latest">Releases</a>
         <a href="https://github.com/Stunspot/stunspots-guides">GitHub</a>
       </nav>
     </header>
 
-    <main class="content-panel">
+    <main class="content-panel" id="main-content" tabindex="-1">
       {{ content }}
     </main>
 
     <footer class="site-footer">
-      <span>Stunspot’s Guides</span>
-      <span>The Advanced Knowledge Base Library</span>
+      <span>Stunspot’s Guides · The Advanced Knowledge Base Library</span>
+      <nav aria-label="Repository support">
+        <a href="https://github.com/Stunspot/stunspots-guides/blob/main/CITATION.cff">Citation</a>
+        <a href="https://github.com/Stunspot/stunspots-guides/blob/main/LICENSE.md">License</a>
+        <a href="https://github.com/Stunspot/stunspots-guides/blob/main/SUPPORT.md">Support</a>
+        <a href="https://github.com/Stunspot/stunspots-guides/blob/main/SECURITY.md">Security</a>
+      </nav>
     </footer>
   </div>
 </body>
