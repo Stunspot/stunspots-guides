@@ -4,7 +4,7 @@
 **Version:** `1.1.0`  
 **Updated:** `2026-12-22`  
 **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`)  
-**Total Tracked Files:** `23`
+**Total Tracked Files:** `24`
 
 This gateway repository indexes **11** public **Stunspot’s Guide to…** repositories (**171** canonical source reports). It does not duplicate individual guide corpora.
 
@@ -23,6 +23,7 @@ This gateway repository indexes **11** public **Stunspot’s Guide to…** repos
 | `README.md` | Public GitHub gateway landing page and library table |
 | `SECURITY.md` | Gateway security and private reporting policy |
 | `STATUS.md` | Current gateway catalog status and settled decisions |
+| `SUPPORT.md` | Gateway issue routing, scope, and business contact |
 | `docs/_config.yml` | GitHub Pages / Jekyll configuration |
 | `docs/_layouts/default.html` | GitHub Pages default HTML layout and Open Graph metadata |
 | `docs/assets/brand/coldwire-bg.jpg` | Pages background texture asset |
