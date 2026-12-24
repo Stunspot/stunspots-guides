@@ -24,8 +24,8 @@ Before uploading, check your platform's current file-size, file-count, privacy, 
 1. **Pick the right canon.** Start from the [Catalog](./catalog.md) and choose the guide whose domain matches your task.
 2. **Download the smallest useful pack.**
    - **No Git required:** open the guide's **Latest Release** page on GitHub and download the release source ZIP, or browse `knowledge-packs/compiled-packs/` (`knowledge-packs/by-part/` in **AI Systems**) and download the `.md` files directly.
-   - **Git / RAG developers:** clone the guide repository and point your indexer at `knowledge-packs/by-report/` (`docs/volume-01/` through `docs/volume-12/` in **AI Systems**).
-3. **Upload and confirm acceptance.** Verify that your workspace accepted the full file without silently rejecting or truncating it. (Note that **AI Systems** totals `2.98 MB`, **Legal Mastery** totals `1.46 MB` with a `792 KB` Volume 2 pack, and **Sales Prospecting** totals `1.35 MB`; the remaining 8 guides total `258–832 KB` each.)
+   - **Git / OKF v0.3 agents / RAG developers:** clone the guide repository and point your OKF consumer (`okf-consume` / `scan.py`) or RAG indexer at `knowledge-packs/by-report/` (`docs/` in **AI Systems**). Every guide's canonical directory is an OKF v0.3 bundle (`index.md`, `log.md`, YAML 1.2 frontmatter typed `Reference` / `Playbook`).
+3. **Upload and confirm acceptance.** Verify that your workspace accepted the full file without silently rejecting or truncating it. (Note that **AI Systems** totals `2.98 MB`, **Legal Mastery** totals `1.48 MB` with a `798 KB` Volume 2 pack, and **Sales Prospecting** totals `1.39 MB`; the remaining 8 guides total `261–839 KB` each.)
 4. **Frame the workspace.** Add a brief project instruction naming the guide and telling the model to apply only the lenses relevant to the user's question rather than summarizing the entire corpus.
 5. **Run a 1-prompt smoke test.** Ask one real task question from your domain and inspect the answer: look for specific concepts, distinctions, or report codes from the loaded guide rather than generic advice or parroted prompt wording.
 6. **Verify consequential claims.** Current primary sources, executable system behavior, local law, and qualified domain experts outrank any guide.
@@ -36,7 +36,7 @@ The 10 standard domain guide repositories organize ingestion files as:
 
 ```text
 knowledge-packs/
-├── by-report/        # Canonical individual reports (best for RAG & narrow context)
+├── by-report/        # Canonical reports + OKF v0.3 bundle root (index.md, log.md)
 ├── compiled-packs/   # Recommended default (3–5 grouped volume files)
 └── omnibus/          # Whole-corpus single file (archive / NotebookLM / large context)
 ```
@@ -78,14 +78,14 @@ When the two guides overlap, treat AI Systems as the engineering layer and Seman
 
 | Symptom | Likely Condition | Recovery Step |
 |---|---|---|
-| Platform rejects upload or silently truncates long files | File exceeds workspace upload or context cap (common with **Omnibus**, **AI Systems** `by-part/`, or **Legal Mastery** Vol. 2 at `792 KB`) | Step down one granularity tier: **Omnibus** → **Compiled Packs** (`by-part/` → `by-volume/` in AI Systems) → **Individual Reports** for the specific topic. |
+| Platform rejects upload or silently truncates long files | File exceeds workspace upload or context cap (common with **Omnibus**, **AI Systems** `by-part/`, or **Legal Mastery** Vol. 2 at `798 KB`) | Step down one granularity tier: **Omnibus** → **Compiled Packs** (`by-part/` → `by-volume/` in AI Systems) → **Individual Reports** for the specific topic. |
 | Model answers with generic advice and ignores the canon | Too many unrelated files loaded, or no project instruction telling the model to consult the files | Trim uploads to only the 1–2 packs covering your problem, add a short instruction naming the guide, and ask the model to cite the report code it drew from. |
 | Model dumps rigid frameworks or bloated checklists on simple questions | Instruction tells the model to apply the whole canon unconditionally | Tell the model to hold foundational framing quietly and activate only the 1–3 relevant lenses from the guide's routing matrix. |
 | Retrieval returns duplicate snippets across multiple chunks | Both individual reports and compiled packs (or omnibus) were indexed into the same RAG store | Keep exactly one pack tier per index (prefer individual source reports for custom RAG) and preserve heading hierarchy and file paths as metadata. |
 
 ## Cite the Specific Guide, Not This Gateway
 
-This repository is the library index. Each guide owns its own `CITATION.cff`, `LICENSE.md`, `STATUS.md` (or `NOTICE.md` in AI Systems), `CHANGELOG.md`, and `manifest.json` (where present). Cite the individual guide when referencing a specific canon; cite this gateway only when citing the catalog itself.
+This repository is the library index. Each guide owns its own `CITATION.cff`, `LICENSE.md`, `STATUS.md` (or `NOTICE.md` in AI Systems), `CHANGELOG.md`, and `manifest.json`. Cite the individual guide when referencing a specific canon; cite this gateway only when citing the catalog itself.
 
 ## Standard Repository Map
 
