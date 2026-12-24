@@ -1,8 +1,8 @@
 # Manifest
 
 **Repository:** `Stunspot/stunspots-guides`  
-**Version:** `1.1.0`  
-**Updated:** `2026-12-22`  
+**Version:** `1.2.0`  
+**Updated:** `2026-12-24`  
 **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`)  
 **Total Tracked Files:** `24`
 

@@ -1,8 +1,8 @@
 # Status
 
 **Repository:** `Stunspot/stunspots-guides`  
-**Status:** v1.1 catalog synchronization (11 public guide canons, 171 canonical reports)  
-**Updated:** 2026-12-22  
+**Status:** v1.2 catalog synchronization — OKF v0.3 conformant (11 public guide canons, 171 canonical reports / 174 OKF concepts)  
+**Updated:** 2026-12-24  
 **Maintainer:** Sam “stunspot” Walker / Collaborative Dynamics
 
 ## Current Function
@@ -21,8 +21,8 @@ It provides:
 ## Current Catalog Count
 
 - **11** public guide repositories indexed (**171** canonical source reports across the library):
-  - **1** multi-part flagship canon (`stunspots-guide-to-ai-systems`, 37 reports across 12 volumes, packaged by part, by volume, and omnibus).
-  - **10** domain canons (`10` to `16` source reports each, packaged by report, compiled volume packs, and omnibus, harmonized to `v1.1` / `CC BY 4.0`).
+  - **1** multi-part flagship canon (`stunspots-guide-to-ai-systems`, 37 reports across 12 volumes + 3 companions, OKF v0.3 rooted at `docs/`, packaged by part, by volume, and omnibus, `v1.2`).
+  - **10** domain canons (`10` to `16` source reports each, packaged by report, compiled volume packs, and omnibus, harmonized to `v1.2` / `OKF v0.3` / `CC BY 4.0`).
 
 ## Ongoing Maintenance
 

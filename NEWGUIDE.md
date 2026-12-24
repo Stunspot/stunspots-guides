@@ -26,6 +26,6 @@ When a new public guide repo is added (or an existing guide changes report/pack 
 
 ## Notes
 
-The guide descriptions, counts, layouts, and Pages URLs are synchronized directly against each repository’s own `manifest.json`, `CITATION.cff`, and `README.md`.
+The guide descriptions, counts, OKF v0.3 bundle roots (`knowledge-packs/by-report/` for standard guides; `docs/` for AI Systems), pack sizes, layouts, and Pages URLs are synchronized directly against each repository’s own `manifest.json`, `CITATION.cff`, and `README.md`.
 
 The gateway deliberately avoids duplicating full corpus content. Its job is discovery, routing, positioning, and catalog maintenance.

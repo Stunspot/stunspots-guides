@@ -31,16 +31,16 @@ See [How to Use These Guides](./how-to-use.md) for multi-guide pairing, retrieva
 | Domain | Reports | Default Pack Size | Guide Pages | GitHub Repository |
 |---|---:|---|---|---|
 | AI systems, prompt engineering, RAG, agents, evals | 37 | `2.98 MB` (5 by-part) | [AI Systems site](https://stunspot.github.io/stunspots-guide-to-ai-systems/) | [AI Systems repo](https://github.com/Stunspot/stunspots-guide-to-ai-systems) |
-| Meaning, signs, reference, symbolic interpretation | 14 | `356 KB` (4 packs) | [Semantics site](https://stunspot.github.io/stunspots-guide-to-semantics-semiotics-and-symbols/) | [Semantics repo](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols) |
-| Money, liquidity, credit, macro regimes | 13 | `832 KB` (4 packs) | [Macroeconomics site](https://stunspot.github.io/stunspots-guide-to-macroeconomics/) | [Macroeconomics repo](https://github.com/Stunspot/stunspots-guide-to-macroeconomics) |
-| Human behavior, regulation, embodiment, adaptive cognition | 12 | `419 KB` (4 packs) | [Neurobiology site](https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/) | [Neurobiology repo](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology) |
-| Vehicles, diagnostics, repair logic, machine systems | 15 | `390 KB` (4 packs) | [Automotive site](https://stunspot.github.io/stunspots-guide-to-automotive-systems/) | [Automotive repo](https://github.com/Stunspot/stunspots-guide-to-automotive-systems) |
-| Venture design, markets, operations, business viability | 14 | `336 KB` (3 packs) | [Venture Formulation site](https://stunspot.github.io/stunspots-guide-to-business-venture-formulation/) | [Venture Formulation repo](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation) |
-| Incentives, equilibrium, conflict, cooperation, governance | 12 | `297 KB` (4 packs) | [Game Theory site](https://stunspot.github.io/stunspots-guide-to-game-theory/) | [Game Theory repo](https://github.com/Stunspot/stunspots-guide-to-game-theory) |
-| Food physics, formulation, culinary systems | 10 | `258 KB` (3 packs) | [Gastronomy site](https://stunspot.github.io/stunspots-guide-to-gastronomic-engineering/) | [Gastronomy repo](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering) |
-| Legal systems, authority, proof, procedure, execution | 15 | `1.46 MB` (4 packs) | [Legal Mastery site](https://stunspot.github.io/stunspots-guide-to-legal-mastery/) | [Legal Mastery repo](https://github.com/Stunspot/stunspots-guide-to-legal-mastery) |
-| Prospecting, buyer systems, demand signals, GTM reasoning | 16 | `1.35 MB` (5 packs) | [Sales Prospecting site](https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/) | [Sales Prospecting repo](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy) |
-| Evidence, sources, public reality, narrative operations | 13 | `331 KB` (4 packs) | [Investigative News site](https://stunspot.github.io/stunspots-guide-to-investigative-news-intelligence/) | [Investigative News repo](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence) |
+| Meaning, signs, reference, symbolic interpretation | 14 | `368 KB` (4 packs) | [Semantics site](https://stunspot.github.io/stunspots-guide-to-semantics-semiotics-and-symbols/) | [Semantics repo](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols) |
+| Money, liquidity, credit, macro regimes | 13 | `839 KB` (4 packs) | [Macroeconomics site](https://stunspot.github.io/stunspots-guide-to-macroeconomics/) | [Macroeconomics repo](https://github.com/Stunspot/stunspots-guide-to-macroeconomics) |
+| Human behavior, regulation, embodiment, adaptive cognition | 12 | `438 KB` (4 packs) | [Neurobiology site](https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/) | [Neurobiology repo](https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology) |
+| Vehicles, diagnostics, repair logic, machine systems | 15 | `397 KB` (4 packs) | [Automotive site](https://stunspot.github.io/stunspots-guide-to-automotive-systems/) | [Automotive repo](https://github.com/Stunspot/stunspots-guide-to-automotive-systems) |
+| Venture design, markets, operations, business viability | 14 | `345 KB` (3 packs) | [Venture Formulation site](https://stunspot.github.io/stunspots-guide-to-business-venture-formulation/) | [Venture Formulation repo](https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation) |
+| Incentives, equilibrium, conflict, cooperation, governance | 12 | `305 KB` (4 packs) | [Game Theory site](https://stunspot.github.io/stunspots-guide-to-game-theory/) | [Game Theory repo](https://github.com/Stunspot/stunspots-guide-to-game-theory) |
+| Food physics, formulation, culinary systems | 10 | `261 KB` (3 packs) | [Gastronomy site](https://stunspot.github.io/stunspots-guide-to-gastronomic-engineering/) | [Gastronomy repo](https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering) |
+| Legal systems, authority, proof, procedure, execution | 15 | `1.48 MB` (4 packs) | [Legal Mastery site](https://stunspot.github.io/stunspots-guide-to-legal-mastery/) | [Legal Mastery repo](https://github.com/Stunspot/stunspots-guide-to-legal-mastery) |
+| Prospecting, buyer systems, demand signals, GTM reasoning | 16 | `1.39 MB` (5 packs) | [Sales Prospecting site](https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/) | [Sales Prospecting repo](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy) |
+| Evidence, sources, public reality, narrative operations | 13 | `336 KB` (4 packs) | [Investigative News site](https://stunspot.github.io/stunspots-guide-to-investigative-news-intelligence/) | [Investigative News repo](https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence) |
 
 ## What Makes These Different
 
@@ -48,17 +48,17 @@ These are not ordinary blog archives or casual reading notes. They are model-fac
 
 Standard domain guides include:
 
-- canonical source reports under `knowledge-packs/by-report/`
+- canonical source reports and **OKF v0.3** knowledge bundle (`index.md`, `log.md`, `Reference`/`Playbook` frontmatter) under `knowledge-packs/by-report/`
 - grouped upload packs under `knowledge-packs/compiled-packs/`
 - whole-corpus omnibus bundles under `knowledge-packs/omnibus/`
 - public guidance and navigation under `docs/`
 - citation, license, status, changelog, support, security, and manifest files at the repository root
 
-The flagship **AI Systems** canon organizes its 37 reports across `docs/volume-01/` through `docs/volume-12/` and packages them under `knowledge-packs/by-part/` (5 recommended multi-volume packs), `knowledge-packs/by-volume/` (12 volume packs), and `knowledge-packs/omnibus/`.
+The flagship **AI Systems** canon roots its **OKF v0.3** bundle at `docs/` (`docs/index.md`, `docs/log.md`, 37 reports across `docs/volume-01/` through `docs/volume-12/`, plus 3 companion guides) and packages derived upload copies under `knowledge-packs/by-part/` (5 recommended multi-volume packs), `knowledge-packs/by-volume/` (12 volume packs), and `knowledge-packs/omnibus/`.
 
 ## Evidence, Limitations, and License
 
-All 11 canons were built through AI-assisted research and synthesis followed by structured v1.1 reconciliation across facts, math, citations, and packaging. Treat them as working reasoning frameworks rather than substitutes for licensed legal, medical, financial, food-safety, or safety-critical engineering judgment. When current primary sources or observed reality contradict a guide, reality wins—report corrections on the affected guide's GitHub Issues page.
+All 11 canons were built through AI-assisted research and synthesis followed by structured v1.1 reconciliation across facts, math, citations, and packaging, and v1.2 Open Knowledge Format (OKF) v0.3 adoption. Treat them as working reasoning frameworks rather than substitutes for licensed legal, medical, financial, food-safety, or safety-critical engineering judgment. When current primary sources or observed reality contradict a guide, reality wins—report corrections on the affected guide's GitHub Issues page.
 
 Original material across this gateway and all 11 current-`main` canons is licensed under **CC BY 4.0** (commercial use allowed with attribution; no implied endorsement).
 

@@ -3,20 +3,24 @@
     "title": "Stunspot’s Guides",
     "subtitle": "The Advanced Knowledge Base Library",
     "description": "Central GitHub gateway for the public Stunspot’s Guide to… model-facing knowledge canons.",
-    "version": "1.1.0",
-    "status": "v1.1_catalog",
-    "date_compiled": "2026-12-22",
+    "version": "1.2.0",
+    "status": "v1.2_catalog",
+    "date_compiled": "2026-12-24",
     "owner": "Stunspot",
     "maintainer": "Sam \"stunspot\" Walker / Collaborative Dynamics",
     "repository": "https://github.com/Stunspot/stunspots-guides",
     "pages_url": "https://stunspot.github.io/stunspots-guides/",
     "website_url": "https://stunspot.com/#guides",
-    "primary_audience": "AI/RAG systems, long-context workspaces, project knowledge bases, retrieval pipelines, agent memory layers, prompt engineers, and human operators using model-facing knowledge corpora.",
-    "license": "Creative Commons Attribution 4.0 International"
+    "primary_audience": "OKF v0.3 agents, AI/RAG systems, long-context workspaces, project knowledge bases, retrieval pipelines, agent memory layers, prompt engineers, and human operators using model-facing knowledge corpora.",
+    "license": "Creative Commons Attribution 4.0 International",
+    "okf_spec_version": "0.3"
   },
   "counts": {
     "guides": 11,
-    "total_source_reports": 171
+    "total_source_reports": 171,
+    "total_okf_concepts": 174,
+    "total_reference_concepts": 142,
+    "total_playbook_concepts": 32
   },
   "directory_policy": {
     "docs": "Gateway navigation, GitHub Pages, and usage guidance.",
@@ -26,7 +30,7 @@
   "common_guide_directory_policy": {
     "standard_guides": {
       "docs": "Navigation, GitHub Pages metadata, and usage guidance.",
-      "knowledge-packs/by-report": "Canonical individual source reports.",
+      "knowledge-packs/by-report": "Canonical individual source reports and OKF v0.3 bundle root (index.md, log.md, YAML 1.2 frontmatter typed Reference / Playbook).",
       "knowledge-packs/compiled-packs": "Grouped volume upload packs for AI/RAG workflows.",
       "knowledge-packs/omnibus": "Whole-corpus bundle for single-file import, archive, or long-context systems."
     },
@@ -34,7 +38,8 @@
       "docs/volume-01..12": "37 canonical individual source reports organized across 12 volume folders.",
       "knowledge-packs/by-part": "Recommended default: 5 grouped multi-volume upload packs.",
       "knowledge-packs/by-volume": "12 single-volume upload packs.",
-      "knowledge-packs/omnibus": "Whole-corpus single-file bundle."
+      "knowledge-packs/omnibus": "Whole-corpus single-file bundle.",
+      "docs": "OKF v0.3 bundle root (docs/index.md, docs/log.md, 37 canonical reports across docs/volume-01..12 plus 3 companion guides typed Reference / Playbook)."
     }
   },
   "guides": [
@@ -46,12 +51,20 @@
       "pages_url": "https://stunspot.github.io/stunspots-guide-to-ai-systems/",
       "license": "Creative Commons Attribution 4.0 International",
       "layout": "ai-systems",
-      "canon_version": "1.1",
+      "canon_version": "1.2",
       "source_reports": 37,
       "volumes": 12,
       "part_packs": 5,
       "volume_packs": 12,
-      "omnibus_files": 1
+      "omnibus_files": 1,
+      "okf_version": "0.3",
+      "okf_bundle_root": "docs",
+      "okf_concepts": 40,
+      "reference_concepts": 30,
+      "playbook_concepts": 10,
+      "default_pack_total": "2.98 MB",
+      "default_pack_range": "452 KB–1.06 MB",
+      "omnibus_size": "2.97 MB"
     },
     {
       "slug": "semantics-semiotics-and-symbols",
@@ -61,11 +74,19 @@
       "pages_url": "https://stunspot.github.io/stunspots-guide-to-semantics-semiotics-and-symbols/",
       "license": "Creative Commons Attribution 4.0 International",
       "layout": "standard",
-      "canon_version": "1.1",
+      "canon_version": "1.2",
       "source_reports": 14,
       "compiled_packs": 4,
       "omnibus_files": 1,
-      "doi": "10.5281/zenodo.21039269"
+      "doi": "10.5281/zenodo.21039269",
+      "okf_version": "0.3",
+      "okf_bundle_root": "knowledge-packs/by-report",
+      "okf_concepts": 14,
+      "reference_concepts": 12,
+      "playbook_concepts": 2,
+      "default_pack_total": "368 KB",
+      "default_pack_range": "49–147 KB",
+      "omnibus_size": "367 KB"
     },
     {
       "slug": "macroeconomics",
@@ -75,11 +96,19 @@
       "pages_url": "https://stunspot.github.io/stunspots-guide-to-macroeconomics/",
       "license": "Creative Commons Attribution 4.0 International",
       "layout": "standard",
-      "canon_version": "1.1",
+      "canon_version": "1.2",
       "source_reports": 13,
       "compiled_packs": 4,
       "omnibus_files": 1,
-      "doi": "10.5281/zenodo.21039281"
+      "doi": "10.5281/zenodo.21039281",
+      "okf_version": "0.3",
+      "okf_bundle_root": "knowledge-packs/by-report",
+      "okf_concepts": 13,
+      "reference_concepts": 11,
+      "playbook_concepts": 2,
+      "default_pack_total": "839 KB",
+      "default_pack_range": "171–300 KB",
+      "omnibus_size": "841 KB"
     },
     {
       "slug": "human-behavioral-neurobiology",
@@ -89,11 +118,19 @@
       "pages_url": "https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/",
       "license": "Creative Commons Attribution 4.0 International",
       "layout": "standard",
-      "canon_version": "1.1",
+      "canon_version": "1.2",
       "source_reports": 12,
       "compiled_packs": 4,
       "omnibus_files": 1,
-      "doi": "10.5281/zenodo.21039283"
+      "doi": "10.5281/zenodo.21039283",
+      "okf_version": "0.3",
+      "okf_bundle_root": "knowledge-packs/by-report",
+      "okf_concepts": 12,
+      "reference_concepts": 10,
+      "playbook_concepts": 2,
+      "default_pack_total": "438 KB",
+      "default_pack_range": "79–161 KB",
+      "omnibus_size": "436 KB"
     },
     {
       "slug": "automotive-systems",
@@ -103,11 +140,19 @@
       "pages_url": "https://stunspot.github.io/stunspots-guide-to-automotive-systems/",
       "license": "Creative Commons Attribution 4.0 International",
       "layout": "standard",
-      "canon_version": "1.1",
+      "canon_version": "1.2",
       "source_reports": 15,
       "compiled_packs": 4,
       "omnibus_files": 1,
-      "doi": "10.5281/zenodo.21039236"
+      "doi": "10.5281/zenodo.21039236",
+      "okf_version": "0.3",
+      "okf_bundle_root": "knowledge-packs/by-report",
+      "okf_concepts": 15,
+      "reference_concepts": 13,
+      "playbook_concepts": 2,
+      "default_pack_total": "397 KB",
+      "default_pack_range": "61–150 KB",
+      "omnibus_size": "401 KB"
     },
     {
       "slug": "business-venture-formulation",
@@ -117,11 +162,19 @@
       "pages_url": "https://stunspot.github.io/stunspots-guide-to-business-venture-formulation/",
       "license": "Creative Commons Attribution 4.0 International",
       "layout": "standard",
-      "canon_version": "1.1",
+      "canon_version": "1.2",
       "source_reports": 14,
       "compiled_packs": 3,
       "omnibus_files": 1,
-      "doi": "10.5281/zenodo.21039191"
+      "doi": "10.5281/zenodo.21039191",
+      "okf_version": "0.3",
+      "okf_bundle_root": "knowledge-packs/by-report",
+      "okf_concepts": 14,
+      "reference_concepts": 12,
+      "playbook_concepts": 2,
+      "default_pack_total": "345 KB",
+      "default_pack_range": "82–144 KB",
+      "omnibus_size": "344 KB"
     },
     {
       "slug": "game-theory",
@@ -131,11 +184,19 @@
       "pages_url": "https://stunspot.github.io/stunspots-guide-to-game-theory/",
       "license": "Creative Commons Attribution 4.0 International",
       "layout": "standard",
-      "canon_version": "1.1",
+      "canon_version": "1.2",
       "source_reports": 12,
       "compiled_packs": 4,
       "omnibus_files": 1,
-      "doi": "10.5281/zenodo.21039265"
+      "doi": "10.5281/zenodo.21039265",
+      "okf_version": "0.3",
+      "okf_bundle_root": "knowledge-packs/by-report",
+      "okf_concepts": 12,
+      "reference_concepts": 9,
+      "playbook_concepts": 3,
+      "default_pack_total": "305 KB",
+      "default_pack_range": "52–102 KB",
+      "omnibus_size": "308 KB"
     },
     {
       "slug": "gastronomic-engineering",
@@ -145,11 +206,19 @@
       "pages_url": "https://stunspot.github.io/stunspots-guide-to-gastronomic-engineering/",
       "license": "Creative Commons Attribution 4.0 International",
       "layout": "standard",
-      "canon_version": "1.1",
+      "canon_version": "1.2",
       "source_reports": 10,
       "compiled_packs": 3,
       "omnibus_files": 1,
-      "doi": "10.5281/zenodo.21039241"
+      "doi": "10.5281/zenodo.21039241",
+      "okf_version": "0.3",
+      "okf_bundle_root": "knowledge-packs/by-report",
+      "okf_concepts": 10,
+      "reference_concepts": 8,
+      "playbook_concepts": 2,
+      "default_pack_total": "261 KB",
+      "default_pack_range": "73–114 KB",
+      "omnibus_size": "261 KB"
     },
     {
       "slug": "legal-mastery",
@@ -159,11 +228,19 @@
       "pages_url": "https://stunspot.github.io/stunspots-guide-to-legal-mastery/",
       "license": "Creative Commons Attribution 4.0 International",
       "layout": "standard",
-      "canon_version": "1.1",
+      "canon_version": "1.2",
       "source_reports": 15,
       "compiled_packs": 4,
       "omnibus_files": 1,
-      "doi": "10.5281/zenodo.21039250"
+      "doi": "10.5281/zenodo.21039250",
+      "okf_version": "0.3",
+      "okf_bundle_root": "knowledge-packs/by-report",
+      "okf_concepts": 15,
+      "reference_concepts": 13,
+      "playbook_concepts": 2,
+      "default_pack_total": "1.48 MB",
+      "default_pack_range": "162–798 KB",
+      "omnibus_size": "1.48 MB"
     },
     {
       "slug": "sales-prospecting-strategy",
@@ -173,11 +250,19 @@
       "pages_url": "https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/",
       "license": "Creative Commons Attribution 4.0 International",
       "layout": "standard",
-      "canon_version": "1.1",
+      "canon_version": "1.2",
       "source_reports": 16,
       "compiled_packs": 5,
       "omnibus_files": 1,
-      "doi": "10.5281/zenodo.21039256"
+      "doi": "10.5281/zenodo.21039256",
+      "okf_version": "0.3",
+      "okf_bundle_root": "knowledge-packs/by-report",
+      "okf_concepts": 16,
+      "reference_concepts": 14,
+      "playbook_concepts": 2,
+      "default_pack_total": "1.39 MB",
+      "default_pack_range": "232–344 KB",
+      "omnibus_size": "1.39 MB"
     },
     {
       "slug": "investigative-news-intelligence",
@@ -187,11 +272,19 @@
       "pages_url": "https://stunspot.github.io/stunspots-guide-to-investigative-news-intelligence/",
       "license": "Creative Commons Attribution 4.0 International",
       "layout": "standard",
-      "canon_version": "1.1",
+      "canon_version": "1.2",
       "source_reports": 13,
       "compiled_packs": 4,
       "omnibus_files": 1,
-      "doi": "10.5281/zenodo.21039246"
+      "doi": "10.5281/zenodo.21039246",
+      "okf_version": "0.3",
+      "okf_bundle_root": "knowledge-packs/by-report",
+      "okf_concepts": 13,
+      "reference_concepts": 10,
+      "playbook_concepts": 3,
+      "default_pack_total": "336 KB",
+      "default_pack_range": "71–95 KB",
+      "omnibus_size": "336 KB"
     }
   ]
 }
