@@ -13,7 +13,8 @@
     "website_url": "https://stunspot.com/#guides",
     "primary_audience": "OKF v0.3 agents, AI/RAG systems, long-context workspaces, project knowledge bases, retrieval pipelines, agent memory layers, prompt engineers, and human operators using model-facing knowledge corpora.",
     "license": "Creative Commons Attribution 4.0 International",
-    "okf_spec_version": "0.3"
+    "okf_spec_version": "0.3",
+    "doi": "10.5281/zenodo.25620057"
   },
   "counts": {
     "guides": 11,
@@ -64,7 +65,8 @@
       "playbook_concepts": 10,
       "default_pack_total": "2.98 MB",
       "default_pack_range": "452 KB–1.06 MB",
-      "omnibus_size": "2.97 MB"
+      "omnibus_size": "2.97 MB",
+      "doi": "10.5281/zenodo.25620055"
     },
     {
       "slug": "semantics-semiotics-and-symbols",

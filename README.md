@@ -13,6 +13,7 @@
 ![Reports: 171](https://img.shields.io/badge/reports-171-teal)
 ![Audience: AI/RAG systems](https://img.shields.io/badge/audience-AI%2FRAG_systems-blueviolet)
 ![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-darkgrey)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25620057.svg)](https://doi.org/10.5281/zenodo.25620057)
 
 This repository is the canonical GitHub index for the public **Stunspot’s Guide to…** Advanced Knowledge Base series.
 
@@ -148,7 +149,7 @@ These guides were constructed through AI-assisted research and synthesis (using 
 ## Citation, Licensing, and Support
 
 - **License:** This gateway and all 11 current-`main` guides are licensed under **Creative Commons Attribution 4.0 International (`CC BY 4.0`)**—see [`LICENSE.md`](./LICENSE.md). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker / Collaborative Dynamics.
-- **Citation:** Each guide owns its own `CITATION.cff`, `LICENSE.md`, `STATUS.md` (or `NOTICE.md` in AI Systems), `CHANGELOG.md`, and Zenodo DOI where issued. Cite the individual guide when referencing a specific canon; cite this gateway's [`CITATION.cff`](./CITATION.cff) only when citing the library index itself.
+- **Citation:** Each guide owns its own `CITATION.cff`, `LICENSE.md`, `STATUS.md` (or `NOTICE.md` in AI Systems), `CHANGELOG.md`, and Zenodo DOI where issued. Cite the individual guide when referencing a specific canon; cite this gateway's [`CITATION.cff`](./CITATION.cff) (Zenodo Concept DOI [`10.5281/zenodo.25620057`](https://doi.org/10.5281/zenodo.25620057)) only when citing the library index itself.
 - **Support & Security:** See [`SUPPORT.md`](./SUPPORT.md) for catalog corrections or business inquiries and [`SECURITY.md`](./SECURITY.md) for private security reporting.
 
 Created by **Sam “stunspot” Walker** and **Collaborative Dynamics**.
