@@ -1,0 +1,28 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Stunspot's Guides",
+  "description": "Central catalog and usage gateway indexing 11 public OKF v0.3 model-facing knowledge canons (171 canonical reports, 174 OKF concepts) under CC BY 4.0.",
+  "folders": [
+    "docs"
+  ],
+  "excludeFolders": [
+    "docs/assets",
+    "docs/_layouts",
+    "scripts",
+    ".github"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "LICENSE.md",
+    "SECURITY.md",
+    "SUPPORT.md",
+    "MANIFEST.md",
+    "STATUS.md",
+    "NEWGUIDE.md"
+  ],
+  "rules": [
+    "Use this gateway to route to the specific domain canon repository and pack tier.",
+    "Never index multiple packaging tiers of the same guide (by-report, compiled-packs, omnibus) together without deduplication.",
+    "Cite the individual domain guide repository rather than this gateway when referencing domain canon content."
+  ]
+}

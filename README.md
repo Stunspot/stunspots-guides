@@ -49,6 +49,8 @@ For a reliable first run (no Git required):
 - [Full Guide Catalog](./docs/catalog.md) — detailed descriptions of all 11 canons grouped by domain.
 - [How to Use These Guides](./docs/how-to-use.md) — complete loading workflow, multi-guide pairing, verification loop, and recovery paths.
 - [Latest Gateway Release](https://github.com/Stunspot/stunspots-guides/releases/latest) — current `v1.2.0` gateway release notes.
+- [Master LLM Index (`llms.txt`)](https://stunspot.github.io/stunspots-guides/llms.txt) ([`docs/llms.txt`](./docs/llms.txt)) — single-URL `llmstxt.org` directory across all 11 canons.
+- [Agent Operating Contract (`AGENTS.md`)](./AGENTS.md) — cross-harness consumption and maintenance rules for AI agents.
 - [Machine-Readable Catalog (`manifest.json`)](./manifest.json) — structured index for scripts and tooling.
 - [Repository Inventory (`MANIFEST.md`)](./MANIFEST.md) — complete file list for this gateway repo.
 - [Support](./SUPPORT.md) · [Security Policy](./SECURITY.md) · [Gateway Pages Site](https://stunspot.github.io/stunspots-guides/) · [Public Landing Page (`stunspot.com/#guides`)](https://stunspot.com/#guides)

@@ -1,0 +1,19 @@
+name: Gateway site, link, or docs fix
+description: Report a broken link, accessibility issue, or clarity improvement on the gateway Pages site or docs.
+title: "Docs/site fix: "
+labels: ["documentation", "links"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Affected page or file
+      placeholder: docs/index.md, docs/how-to-use.md, or docs/llms.txt
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Issue details and proposed fix
+      description: Describe the broken link, layout/accessibility defect, or wording fix.
+    validations:
+      required: true

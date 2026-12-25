@@ -3,15 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ page.description | default: site.description }}">
+  <title>{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" type="text/plain" title="LLM Index (llms.txt)" href="{{ '/llms.txt' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
   <!-- Social Preview / Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Stunspot’s Guides">
-  <meta property="og:title" content="{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}">
-  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:title" content="{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ '/assets/brand/social-preview.png' | absolute_url }}">
   <meta property="og:image:secure_url" content="{{ '/assets/brand/social-preview.png' | absolute_url }}">
@@ -20,9 +22,165 @@
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}">
-  <meta name="twitter:description" content="{{ page.description | default: site.description }}">
+  <meta name="twitter:title" content="{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}">
+  <meta name="twitter:description" content="{{ page.description | default: site.description | escape }}">
   <meta name="twitter:image" content="{{ '/assets/brand/social-preview.png' | absolute_url }}">
+  <!-- Structured Data (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DataCatalog",
+    "name": "Stunspot's Guides",
+    "alternateName": "The Advanced Knowledge Base Library",
+    "description": "Central GitHub gateway for the public Stunspot’s Guide to… model-facing knowledge canons.",
+    "url": "https://stunspot.github.io/stunspots-guides/",
+    "sameAs": [
+      "https://github.com/Stunspot/stunspots-guides",
+      "https://stunspot.com/#guides"
+    ],
+    "version": "1.2.0",
+    "dateModified": "2026-12-24",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "creator": {
+      "@type": "Person",
+      "name": "Sam \"stunspot\" Walker",
+      "alternateName": "stunspot",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Collaborative Dynamics",
+        "url": "https://www.collaborative-dynamics.com/"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Collaborative Dynamics",
+      "url": "https://www.collaborative-dynamics.com/"
+    },
+    "keywords": [
+      "advanced-knowledge-base",
+      "rag",
+      "ai-systems",
+      "model-facing-knowledge",
+      "prompt-engineering",
+      "knowledge-canon",
+      "open-knowledge-format",
+      "okf"
+    ],
+    "dataset": [
+      {
+        "@type": "Dataset",
+        "name": "Stunspot’s Guide to AI Systems",
+        "description": "A Markdown-native, model-loadable operating canon for production AI systems spanning 12 volumes and 37 reports (AI-ENG-A through AI-ENG-AK).",
+        "url": "https://stunspot.github.io/stunspots-guide-to-ai-systems/",
+        "sameAs": "https://github.com/Stunspot/stunspots-guide-to-ai-systems",
+        "version": "1.2",
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Stunspot’s Guide to Semantics, Semiotics, and Symbols",
+        "description": "A model-facing Semantic-Semiotic Intelligence canon for representation, reference, signs, meaning, symbols, interpretation, grounding, semantic pathology, and assistant governance.",
+        "url": "https://stunspot.github.io/stunspots-guide-to-semantics-semiotics-and-symbols/",
+        "sameAs": "https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols",
+        "version": "1.2",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://doi.org/10.5281/zenodo.21039269"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Stunspot’s Guide to Macroeconomics",
+        "description": "A model-facing macroeconomics canon for monetary systems, liquidity regimes, financial instability, and institutional strategy.",
+        "url": "https://stunspot.github.io/stunspots-guide-to-macroeconomics/",
+        "sameAs": "https://github.com/Stunspot/stunspots-guide-to-macroeconomics",
+        "version": "1.2",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://doi.org/10.5281/zenodo.21039281"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Stunspot’s Guide to Human Behavioral Neurobiology",
+        "description": "A model-facing canon for interpreting human behavior as embodied, predictive, metabolically constrained, socially regulated, culturally patterned, and ecologically situated.",
+        "url": "https://stunspot.github.io/stunspots-guide-to-human-behavioral-neurobiology/",
+        "sameAs": "https://github.com/Stunspot/stunspots-guide-to-human-behavioral-neurobiology",
+        "version": "1.2",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://doi.org/10.5281/zenodo.21039283"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Stunspot’s Guide to Automotive Systems",
+        "description": "A model-facing automotive systems canon for AI/RAG use.",
+        "url": "https://stunspot.github.io/stunspots-guide-to-automotive-systems/",
+        "sameAs": "https://github.com/Stunspot/stunspots-guide-to-automotive-systems",
+        "version": "1.2",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://doi.org/10.5281/zenodo.21039236"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Stunspot’s Guide to Business Venture Formulation",
+        "description": "A model-facing venture formulation canon for enterprise ontology, operational epistemology, market power, customer reality, stage transitions, offer positioning, unit economics, GTM motion, operating models, capital strategy, organizational authority, institutional legitimacy, diagnostics, and execution control.",
+        "url": "https://stunspot.github.io/stunspots-guide-to-business-venture-formulation/",
+        "sameAs": "https://github.com/Stunspot/stunspots-guide-to-business-venture-formulation",
+        "version": "1.2",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://doi.org/10.5281/zenodo.21039191"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Stunspot’s Guide to Game Theory",
+        "description": "A model-facing strategic-systems knowledge canon for incentives, interdependence, equilibrium, institutional design, strategic failure, and long-run governance.",
+        "url": "https://stunspot.github.io/stunspots-guide-to-game-theory/",
+        "sameAs": "https://github.com/Stunspot/stunspots-guide-to-game-theory",
+        "version": "1.2",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://doi.org/10.5281/zenodo.21039265"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Stunspot’s Guide to Gastronomic Engineering",
+        "description": "A Markdown-native, model-facing knowledge canon for deterministic food physics, closed-loop culinary formulation, experimental protocols, food-safety gates, and dietary constraint engineering unified across 10 reports (A-J).",
+        "url": "https://stunspot.github.io/stunspots-guide-to-gastronomic-engineering/",
+        "sameAs": "https://github.com/Stunspot/stunspots-guide-to-gastronomic-engineering",
+        "version": "1.2",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://doi.org/10.5281/zenodo.21039241"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Stunspot’s Guide to Legal Mastery",
+        "description": "A model-facing Markdown knowledge canon for legal systems reasoning and AI/RAG use.",
+        "url": "https://stunspot.github.io/stunspots-guide-to-legal-mastery/",
+        "sameAs": "https://github.com/Stunspot/stunspots-guide-to-legal-mastery",
+        "version": "1.2",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://doi.org/10.5281/zenodo.21039250"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Stunspot’s Guide to Sales Prospecting Strategy",
+        "description": "A model-facing canon for demand-signal architecture, buyer-system mapping, and AI/RAG prospecting reasoning.",
+        "url": "https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/",
+        "sameAs": "https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy",
+        "version": "1.2",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://doi.org/10.5281/zenodo.21039256"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Stunspot’s Guide to Investigative News Intelligence",
+        "description": "A model-facing investigative news intelligence canon for evidence reasoning, public-reality mapping, source topology, narrative-operation analysis, bounded causal inference, editorial legal gating, and unified runtime execution under partial observability.",
+        "url": "https://stunspot.github.io/stunspots-guide-to-investigative-news-intelligence/",
+        "sameAs": "https://github.com/Stunspot/stunspots-guide-to-investigative-news-intelligence",
+        "version": "1.2",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "identifier": "https://doi.org/10.5281/zenodo.21039246"
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
@@ -53,6 +211,7 @@
         <a href="https://github.com/Stunspot/stunspots-guides/blob/main/LICENSE.md">License</a>
         <a href="https://github.com/Stunspot/stunspots-guides/blob/main/SUPPORT.md">Support</a>
         <a href="https://github.com/Stunspot/stunspots-guides/blob/main/SECURITY.md">Security</a>
+        <a href="{{ '/llms.txt' | relative_url }}">llms.txt</a>
       </nav>
     </footer>
   </div>

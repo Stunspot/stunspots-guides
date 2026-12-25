@@ -1,0 +1,31 @@
+{
+  "title": "Stunspot's Guides: The Advanced Knowledge Base Library",
+  "description": "Central GitHub gateway for the public Stunspot’s Guide to… model-facing knowledge canons.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Walker, Sam",
+      "affiliation": "Collaborative Dynamics"
+    }
+  ],
+  "keywords": [
+    "advanced-knowledge-base",
+    "rag",
+    "ai-systems",
+    "model-facing-knowledge",
+    "prompt-engineering",
+    "knowledge-canon",
+    "open-knowledge-format",
+    "okf",
+    "llms-txt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://stunspot.github.io/stunspots-guides/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+name: Catalog sync or metadata mismatch
+description: Report out-of-sync report counts, pack sizes, version tags, DOIs, or links across the gateway catalog.
+title: "Catalog sync: "
+labels: ["catalog", "metadata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for gateway-level metadata drift (counts, pack sizes, versions, OKF bundle roots, or DOIs). For factual corrections inside a specific canon, open an issue on that guide's repository.
+  - type: input
+    id: affected-file
+    attributes:
+      label: Affected gateway file(s)
+      placeholder: manifest.json, README.md, docs/catalog.md, or docs/llms.txt
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed mismatch
+      description: Describe what the gateway lists vs. what the target guide repository contains.
+    validations:
+      required: true

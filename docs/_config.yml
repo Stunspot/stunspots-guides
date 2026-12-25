@@ -18,3 +18,6 @@ exclude:
   - SUPPORT.md
   - LICENSE.md
   - CITATION.cff
+
+plugins:
+  - jekyll-sitemap
