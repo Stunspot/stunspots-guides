@@ -1,6 +1,6 @@
 # Security Policy
 
-This repository contains Markdown index, catalog, and navigation materials for **Stunspot’s Guides** (*The Advanced Knowledge Base Library*), not executable software.
+This repository contains Markdown index, catalog, and navigation materials for **Stunspot’s Guides** (*The Advanced Knowledge Base Library*), not runtime application software (the only script is the repository verification helper `scripts/verify_hub.py`).
 
 ## Confidential First Contact
 

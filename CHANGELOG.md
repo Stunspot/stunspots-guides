@@ -4,6 +4,7 @@
 
 ### Changed
 - Synchronized the gateway (`README.md`, `manifest.json`, `docs/index.md`, `docs/catalog.md`, `docs/how-to-use.md`, `STATUS.md`, `MANIFEST.md`, `CITATION.cff`, and `NEWGUIDE.md`) with the `v1.2` **Open Knowledge Format (OKF) v0.3** rollout across all 11 public canons (`171` canonical reports / `174` total OKF concepts: `142` `Reference`, `32` `Playbook`).
+- Added AI/web discovery and CI automation standards: `docs/llms.txt` (`llmstxt.org`), root `AGENTS.md`, `context7.json`, `.zenodo.json`, Schema.org `DataCatalog` JSON-LD + `jekyll-sitemap` + `docs/robots.txt`, `.github/ISSUE_TEMPLATE/` issue chooser, `scripts/verify_hub.py`, and `.github/workflows/verify-canon.yml`.
 - Updated every guide's verified compiled-pack size range, compiled total, and omnibus size in `manifest.json`, `README.md`, `docs/index.md`, `docs/catalog.md`, and `docs/how-to-use.md` after deterministic v1.2 pack rebuilds.
 - Documented OKF v0.3 bundle roots (`knowledge-packs/by-report/` for the 10 standard guides; `docs/` for `stunspots-guide-to-ai-systems`) and `Reference`/`Playbook` concept typing.
 
