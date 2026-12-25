@@ -12,6 +12,10 @@ date-released: "2026-12-24"
 url: "https://stunspot.github.io/stunspots-guides/"
 repository-code: "https://github.com/Stunspot/stunspots-guides"
 license: "CC-BY-4.0"
+doi: "10.5281/zenodo.25620057"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25620057"
 keywords:
   - advanced-knowledge-base
   - rag
